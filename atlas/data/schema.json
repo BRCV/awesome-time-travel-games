@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Time Travel Mechanics Atlas dataset",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "license",
+    "entry_count",
+    "entries"
+  ],
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "license": {
+      "type": "string"
+    },
+    "generated_from": {
+      "type": "string"
+    },
+    "entry_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "properties": {
+          "browser": {
+            "description": "true only when verified playable in a browser with no download; null means not verified",
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "category": {
+            "enum": [
+              "loops",
+              "branching",
+              "rewind",
+              "interactive-fiction",
+              "maintainer"
+            ]
+          },
+          "classification_confidence": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "description": {
+            "description": "One sentence, no spoilers, about what the time mechanic does",
+            "type": "string"
+          },
+          "free": {
+            "description": "true only when verified free in full; null means not verified, never a guess",
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "id": {
+            "pattern": "^[a-z0-9-]+$",
+            "type": "string"
+          },
+          "loop_span": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "maintainer_work": {
+            "type": "boolean"
+          },
+          "mechanic_tags": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "notes": {
+            "type": "string"
+          },
+          "reset_trigger": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sources": {
+            "items": {
+              "format": "uri",
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "timeline_model": {
+            "enum": [
+              "loop",
+              "branching",
+              "mutable",
+              "fixed",
+              "rewind",
+              "era-hopping",
+              "self-cooperation"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "url": {
+            "format": "uri",
+            "type": "string"
+          },
+          "what_persists": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "who_remembers": {
+            "enum": [
+              "player",
+              "character",
+              "both",
+              "one-character",
+              "none",
+              "not-applicable",
+              "unknown"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "url",
+          "category",
+          "timeline_model",
+          "who_remembers",
+          "what_persists",
+          "mechanic_tags",
+          "maintainer_work",
+          "description",
+          "sources",
+          "classification_confidence"
+        ],
+        "title": "Atlas entry",
+        "type": "object"
+      }
+    }
+  }
+}
