@@ -12,6 +12,7 @@ Maintained by Caio Victor, creator of the [Divergence Archive](https://divergenc
 - [Rewind](#rewind)
 - [Interactive fiction and browser](#interactive-fiction-and-browser)
 - [From the maintainer](#from-the-maintainer)
+- [The Atlas: this list as data](#the-atlas-this-list-as-data)
 - [How entries are chosen](#how-entries-are-chosen)
 
 ## Start here
@@ -76,6 +77,24 @@ Text adventures and small web games, from nine-minute puzzles to large parser cl
 ## From the maintainer
 
 - [Change Nothing, Episode 1: The Café](https://divergencearchive.com/change-nothing/) - You are Arthur Vane, a field agent sent to Vienna in 1932, where a woman at table 14 knows your name and every choice branches into a layer the Archive may abandon, as in the opening waltz in a café while the reality around it thins out until mostly white remains and the music keeps playing. Also on [itch.io](https://brcv26.itch.io/change-nothing). [free, browser]
+
+## The Atlas: this list as data
+
+The same 32 entries, structured. The **Time Travel Mechanics Atlas** records
+what time does in each game: the timeline model (loop, branching, mutable,
+fixed, rewind, era-hopping, self-cooperation), **who remembers** when time
+resets (the player, the character, both, or only one member of the party),
+what persists between resets, and whether the work is verified free or
+playable in the browser.
+
+- Browse and filter: [Atlas explorer](https://brcv.github.io/awesome-time-travel-games/atlas/)
+- Data: [`atlas/data/atlas.json`](atlas/data/atlas.json) and
+  [`atlas/data/atlas.csv`](atlas/data/atlas.csv), CC0, reuse freely.
+- Schema: [`atlas/data/schema.json`](atlas/data/schema.json)
+- How classification works: [`atlas/docs/TAXONOMY.md`](atlas/docs/TAXONOMY.md)
+
+Classifications are editorial and carry a confidence level. Disagree with
+one? Open an issue with a source. That argument is the point.
 
 ## How entries are chosen
 
